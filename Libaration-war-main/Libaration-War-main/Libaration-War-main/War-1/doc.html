@@ -1,0 +1,270 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <title>Liberation War Documents Archive</title> <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Bootstrap CSS --> <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"> <link rel="stylesheet" href="style.css"> </head> <body> <!-- ===== NAVBAR ===== --> <nav class="navbar navbar-expand-lg navbar-dark bg-light fixed-top"> <div class="container"> <a class="navbar-brand fw-bold text-dark" href="home.html">Liberation War</a> <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarContent"> <span class="navbar-toggler-icon bg-dark"></span> </button> <div class="collapse navbar-collapse" id="navbarContent"> <ul class="navbar-nav ms-auto"> <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li> <li class="nav-item"><a class="nav-link active" href="doc.html">Documents</a></li> <li class="nav-item"><a class="nav-link" href="inter.html">Interviews</a></li> <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li> </ul> <a href="contact.html" class="btn btn-dark ms-lg-3">Contact</a> </div> </div> </nav> <!-- ===== HERO ===== --> <section class="hero hero-doc"> <div class="container text-center hero-content"> <h1 class="display-4 fw-bold">Liberation War Documents</h1> <p class="lead"> The Ministry of Liberation War Affairs has been actively involved in initiatives to honor the memory of the 1971 Liberation War. </p> </div> </section>
+
+<!-- ===== FILTERS ===== -->
+<section class="docs">
+<div class="container my-4">
+    <div class="row g-3">
+        <div class="col-md-4">
+            <select id="typeFilter" class="form-select">
+                <option value="all">All Types</option>
+                <option value="declaration">Declaration</option>
+                <option value="treaty">Treaty</option>
+                <option value="letter">Letter</option>
+            </select>
+        </div>
+        <div class="col-md-4">
+            <select id="yearFilter" class="form-select">
+                <option value="all">All Years</option>
+                <option value="1971">1971</option>
+                <option value="1972">1972</option>
+            </select>
+        </div>
+        <div class="col-md-4">
+            <select id="relFilter" class="form-select">
+                <option value="all">All Relevance</option>
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+            </select>
+        </div>
+    </div>
+</div>
+
+<!-- ===== DOCUMENTS ===== -->
+<div class="container mb-5">
+<div class="row g-4" id="documents">
+
+<!-- ===== DECLARATIONS ===== -->
+<div class="col-md-4 document" data-type="declaration" data-year="1971" data-rel="high"
+data-title="Declaration of Independence"
+data-desc="Official proclamation declaring the independence of Bangladesh."
+data-source="26 March 1971 | Mujibnagar Govt">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-primary">Declaration</span>
+<h5 class="mt-2">Declaration of Independence</h5>
+<p>Official proclamation of Bangladesh independence.</p>
+<p><b>Date:</b> 26 March 1971<br><b>Source:</b> Mujibnagar Govt</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="declaration" data-year="1971" data-rel="high"
+data-title="Formation of Provisional Government"
+data-desc="Announcement of Mujibnagar Government formation."
+data-source="10 April 1971 | Provisional Govt">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-primary">Declaration</span>
+<h5 class="mt-2">Formation of Provisional Government</h5>
+<p>Announcement of Mujibnagar Government.</p>
+<p><b>Date:</b> 10 April 1971<br><b>Source:</b> Provisional Govt</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="declaration" data-year="1971" data-rel="medium"
+data-title="Mujibnagar Declaration"
+data-desc="Administrative declaration issued during the war."
+data-source="1971 | National Archives">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-primary">Declaration</span>
+<h5 class="mt-2">Mujibnagar Declaration</h5>
+<p>Administrative declaration during war.</p>
+<p><b>Date:</b> 1971<br><b>Source:</b> National Archives</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="declaration" data-year="1971" data-rel="medium"
+data-title="Swadhin Bangla Radio Broadcast"
+data-desc="Broadcast messages that inspired freedom fighters."
+data-source="March 1971 | SBK">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-primary">Declaration</span>
+<h5 class="mt-2">Swadhin Bangla Radio Broadcast</h5>
+<p>Freedom message broadcast.</p>
+<p><b>Date:</b> March 1971<br><b>Source:</b> SBK</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="declaration" data-year="1971" data-rel="high"
+data-title="Call for Nationwide Resistance"
+data-desc="Public call encouraging resistance against occupation forces."
+data-source="1971 | War Council">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-primary">Declaration</span>
+<h5 class="mt-2">Call for Nationwide Resistance</h5>
+<p>Public call to resist occupation forces.</p>
+<p><b>Date:</b> 1971<br><b>Source:</b> War Council</p>
+</div></div></div>
+
+<!-- ===== TREATIES ===== -->
+<div class="col-md-4 document" data-type="treaty" data-year="1972" data-rel="high"
+data-title="Indo-Bangladesh Treaty of Friendship"
+data-desc="Foundation of diplomatic relations between Bangladesh and India."
+data-source="1972 | Ministry of Foreign Affairs">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-success">Treaty</span>
+<h5 class="mt-2">Indo-Bangladesh Treaty of Friendship</h5>
+<p>Foundation of diplomatic relations.</p>
+<p><b>Date:</b> 1972<br><b>Source:</b> Ministry of Foreign Affairs</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="treaty" data-year="1972" data-rel="high"
+data-title="Simla Agreement"
+data-desc="Peace framework agreement in South Asia."
+data-source="1972 | International Records">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-success">Treaty</span>
+<h5 class="mt-2">Simla Agreement</h5>
+<p>South Asia peace framework.</p>
+<p><b>Date:</b> 1972<br><b>Source:</b> International Records</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="treaty" data-year="1972" data-rel="medium"
+data-title="Trade Cooperation Agreement"
+data-desc="Framework for post-war trade cooperation."
+data-source="1972 | Ministry of Commerce">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-success">Treaty</span>
+<h5 class="mt-2">Trade Cooperation Agreement</h5>
+<p>Trade relations framework.</p>
+<p><b>Date:</b> 1972<br><b>Source:</b> Ministry of Commerce</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="treaty" data-year="1972" data-rel="medium"
+data-title="Border Security Agreement"
+data-desc="Agreement for border management and security."
+data-source="1972 | Border Affairs Office">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-success">Treaty</span>
+<h5 class="mt-2">Border Security Agreement</h5>
+<p>Border management pact.</p>
+<p><b>Date:</b> 1972<br><b>Source:</b> Border Affairs Office</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="treaty" data-year="1972" data-rel="medium"
+data-title="Reconstruction Cooperation Pact"
+data-desc="Post-war rebuilding cooperation agreement."
+data-source="1972 | Planning Ministry">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-success">Treaty</span>
+<h5 class="mt-2">Reconstruction Cooperation Pact</h5>
+<p>Post-war rebuilding cooperation.</p>
+<p><b>Date:</b> 1972<br><b>Source:</b> Planning Ministry</p>
+</div></div></div>
+
+<!-- ===== LETTERS ===== -->
+<div class="col-md-4 document" data-type="letter" data-year="1971" data-rel="high"
+data-title="Mujib’s Wartime Letters"
+data-desc="Letters written by Bangabandhu during the Liberation War."
+data-source="1971 | Bangabandhu Archive">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-secondary">Letter</span>
+<h5 class="mt-2">Mujib’s Wartime Letters</h5>
+<p>Letters by Bangabandhu during war.</p>
+<p><b>Date:</b> 1971<br><b>Source:</b> Bangabandhu Archive</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="letter" data-year="1971" data-rel="medium"
+data-title="Freedom Fighter Letters"
+data-desc="Personal letters sent from the battlefield."
+data-source="1971 | Liberation War Museum">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-secondary">Letter</span>
+<h5 class="mt-2">Freedom Fighter Letters</h5>
+<p>Letters from battlefield.</p>
+<p><b>Date:</b> 1971<br><b>Source:</b> Liberation War Museum</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="letter" data-year="1971" data-rel="medium"
+data-title="Government Circular Letters"
+data-desc="Official wartime circular communications."
+data-source="1971 | Govt Records">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-secondary">Letter</span>
+<h5 class="mt-2">Government Circular Letters</h5>
+<p>Official wartime circulars.</p>
+<p><b>Date:</b> 1971<br><b>Source:</b> Govt Records</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="letter" data-year="1971" data-rel="high"
+data-title="International Appeals"
+data-desc="Letters sent to international leaders seeking support."
+data-source="1971 | Foreign Affairs Archive">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-secondary">Letter</span>
+<h5 class="mt-2">International Appeals</h5>
+<p>Letters to world leaders.</p>
+<p><b>Date:</b> 1971<br><b>Source:</b> Foreign Affairs Archive</p>
+</div></div></div>
+
+<div class="col-md-4 document" data-type="letter" data-year="1971" data-rel="medium"
+data-title="Refugee Camp Communications"
+data-desc="Letters written from refugee camps."
+data-source="1971 | Relief Records">
+<div class="card h-100"><div class="card-body">
+<span class="badge bg-secondary">Letter</span>
+<h5 class="mt-2">Refugee Camp Communications</h5>
+<p>Letters from refugee camps.</p>
+<p><b>Date:</b> 1971<br><b>Source:</b> Relief Records</p>
+</div></div></div>
+
+</div>
+</div>
+</section>
+
+<!-- ===== MODAL ===== -->
+<div class="modal fade" id="docModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 id="modalTitle"></h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p id="modalType"></p>
+                <p id="modalDesc"></p>
+                <p id="modalMeta" class="text-muted"></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+const modal = new bootstrap.Modal(document.getElementById("docModal"));
+
+const typeFilter = document.getElementById("typeFilter");
+const yearFilter = document.getElementById("yearFilter");
+const relFilter  = document.getElementById("relFilter");
+
+function applyFilters() {
+    const t = typeFilter.value;
+    const y = yearFilter.value;
+    const r = relFilter.value;
+
+    document.querySelectorAll(".document").forEach(doc => {
+        const ok =
+            (t === "all" || doc.dataset.type === t) &&
+            (y === "all" || doc.dataset.year === y) &&
+            (r === "all" || doc.dataset.rel === r);
+
+        doc.style.display = ok ? "block" : "none";
+    });
+}
+
+typeFilter.addEventListener("change", applyFilters);
+yearFilter.addEventListener("change", applyFilters);
+relFilter.addEventListener("change", applyFilters);
+
+/* MODAL */
+document.querySelectorAll(".document").forEach(doc => {
+    doc.style.cursor = "pointer";
+    doc.addEventListener("click", () => {
+        modalTitle.textContent = doc.dataset.title;
+        modalDesc.textContent = doc.dataset.desc;
+        modalMeta.textContent = doc.dataset.source;
+        modalType.innerHTML =
+            `<b>Type:</b> ${doc.dataset.type} |
+             <b>Year:</b> ${doc.dataset.year} |
+             <b>Relevance:</b> ${doc.dataset.rel}`;
+        modal.show();
+    });
+});
+</script>
+
+</body>
+</html>

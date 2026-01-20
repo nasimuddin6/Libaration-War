@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation War - Home</title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-dark" href="home.html">Liberation War</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon bg-dark"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doc.html">Documents</a></li>
+                    <li class="nav-item"><a class="nav-link" href="inter.html"> Interviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-dark ms-lg-3">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="hero hero-home">
+        <div class="container">
+            <div class="container hero-content text-center">
+                <h1 class="display-4 fw-bold">Liberation War Archive</h1>
+                <p class="lead">The Ministry of Liberation War Affairs has been actively involved in various initiatives
+                    to honor the memory of the 1971 Bangladesh Liberation War.</p>
+            </div>
+        </div>
+    </section>
+    <section class="introduction pt-5">
+        <h2 class="text-center fw-bold pb-2">Bangladesh Liberation War</h2>
+        <div class="container">
+            <div class="card">
+                <div class="card-body">
+                    The war changed the geopolitical landscape of South Asia, with the emergence of Bangladesh as the
+                    world's seventh-most populous country. Due to complex regional alliances, the war was a major
+                    episode in Cold War tensions involving the United States, the Soviet Union and China. The majority
+                    of member states in the United Nations recognized Bangladesh as a sovereign nation in 1972.
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-body">
+                    Before the Partition of British India, the Lahore Resolution initially envisaged separate
+                    Muslim-majority states in British India's eastern and northwestern zones. A proposal for an
+                    independent United Bengal was mooted by Prime Minister Huseyn Shaheed Suhrawardy in 1946 but opposed
+                    by the colonial authorities. The East Pakistan Renaissance Society advocated the creation of a
+                    sovereign state in eastern British India.[27]
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <section class="detail-section py-5 bg-light">
+        <div class="container">
+            <h1 class="mb-5 text-center fw-bold">FEATURED</h1>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/document-428330_640.jpg" alt="Farming Guides" class="img-fluid mb-3">
+                        <h4>Featured Documents</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi iste nulla harum inventore
+                            vero a quidem illo minus repellendus debitis!</p>
+                        <a href="doc.html" class="btn btn-dark">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <iframe width="100%" height="245"
+                            src="https://www.youtube.com/embed/DUtBr2Pt-aM?si=urnhw5F--xTGHUjN"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <h4>Featured Interviews</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi iste nulla harum inventore
+                            vero a quidem illo minus repellendus debitis!</p>
+                        <a href="inter.html" class="btn btn-dark">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="guide-card text-center h-100">
+                        <img src="image/gallery10.jpg" alt="Pest Control" class="img-fluid mb-3">
+                        <h4>Featured Gallery</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi iste nulla harum inventore
+                            vero a quidem illo minus repellendus debitis!</p>
+                        <a href="gallery.html" class="btn btn-dark">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="bg-light">
+    <div class="text-center pb-3">
+        <p class="mb-0">
+            &copy; <span id="year"></span> Liberation War | <span id="clock"></span>
+        </p>
+    </div>
+
+
+
+
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+
+            const year = now.getFullYear();
+            const time = now.toLocaleTimeString();
+            const date = now.toLocaleDateString();
+
+            document.getElementById("year").textContent = year;
+            document.getElementById("clock").textContent = date + " " + time;
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,198 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liberation War - Interview</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-dark" href="home.html">Liberation War</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon bg-dark"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="doc.html">Documents</a></li>
+          <li class="nav-item"><a class="nav-link" href="inter.html"> Interviews</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-dark ms-lg-3">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <section class="hero hero-contact">
+    <div class="container hero-content text-center">
+      <h1 class="display-4 fw-bold">Contact Us</h1>
+      <p class="lead">Have questions? Get in touch with our team for guidance and support.</p>
+    </div>
+
+  </section>
+  </section>
+  <section class="py-5 mt-5">
+    <div class="container">
+      <h1 class="text-center mb-5">Send Us a Message</h1>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+
+          <form id="contactForm" novalidate>
+
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your Name">
+              <div class="invalid-feedback">Please enter your full name</div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="Your Email">
+              <div class="invalid-feedback">Please enter a valid email address</div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Your Message"></textarea>
+              <div class="invalid-feedback">Message cannot be empty</div>
+            </div>
+
+
+            <div class="mb-3">
+              <label class="form-label">Upload Image / Document</label>
+              <input type="file" class="form-control" id="file" accept=".jpg,.jpeg,.png,.pdf,.doc,.docx">
+              <div class="invalid-feedback">
+                Only image or document allowed (Max 2MB)
+              </div>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="btn btn-success px-4">Submit</button>
+            </div>
+
+
+            <div class="alert alert-success mt-4 d-none text-center" id="successMsg">
+              ✅ Your message has been submitted successfully!
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <hr class="bg-light">
+  <div class="text-center pb-3">
+    <p class="mb-0">
+      &copy; <span id="year"></span> Liberation War | <span id="clock"></span>
+    </p>
+  </div>
+
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+
+      const year = now.getFullYear();
+      const time = now.toLocaleTimeString();
+      const date = now.toLocaleDateString();
+
+      document.getElementById("year").textContent = year;
+      document.getElementById("clock").textContent = date + " " + time;
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+
+  <script>
+    const form = document.getElementById("contactForm");
+    const nameField = document.getElementById("name");
+    const emailField = document.getElementById("email");
+    const messageField = document.getElementById("message");
+    const fileField = document.getElementById("file");
+    const successMsg = document.getElementById("successMsg");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      let isValid = true;
+
+      // Reset previous states
+      [nameField, emailField, messageField, fileField].forEach(field => {
+        field.classList.remove("is-invalid");
+      });
+      successMsg.classList.add("d-none");
+
+      // ✅ Name validation
+      if (nameField.value.trim() === "") {
+        nameField.classList.add("is-invalid");
+        isValid = false;
+      }
+
+      // ✅ Email validation
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailPattern.test(emailField.value.trim())) {
+        emailField.classList.add("is-invalid");
+        isValid = false;
+      }
+
+      // ✅ Message validation
+      if (messageField.value.trim() === "") {
+        messageField.classList.add("is-invalid");
+        isValid = false;
+      }
+
+      // ✅ File validation (optional)
+      if (fileField.files.length > 0) {
+        const file = fileField.files[0];
+        const allowedTypes = [
+          "image/jpeg",
+          "image/png",
+          "application/pdf",
+          "application/msword",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        ];
+
+        // Size check (2MB)
+        if (file.size > 2 * 1024 * 1024) {
+          fileField.classList.add("is-invalid");
+          isValid = false;
+        }
+
+        // Type check
+        if (!allowedTypes.includes(file.type)) {
+          fileField.classList.add("is-invalid");
+          isValid = false;
+        }
+      }
+
+      // ✅ If everything is valid
+      if (isValid) {
+        successMsg.classList.remove("d-none");
+        form.reset();
+      }
+    });
+  </script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

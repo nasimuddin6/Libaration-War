@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation War Interviews</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-dark" href="home.html">Liberation War</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon bg-dark"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doc.html">Documents</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="inter.html"> Interviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn-dark ms-lg-3">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="hero hero-inter">
+        <div class="container">
+            <div class="container hero-content text-center">
+                <h1 class="display-4 fw-bold">Liberation War Interview</h1>
+                <p class="lead">The Ministry of Liberation War Affairs has been actively involved in various initiatives
+                    to honor the memory of the 1971 Bangladesh Liberation War.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INTERVIEWS ===== -->
+    <section class="inter">
+        <div class="container my-5">
+            <div class="row g-4">
+
+                <!-- Interview 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <span class="badge bg-primary">Freedom Fighter</span>
+                            <h5 class="mt-2">Abdul Karim</h5>
+                            <p><b>Age during war:</b> 24<br><b>Role:</b> Guerrilla Fighter</p>
+                            <p><b>Testimony:</b> Recounts the first battle in sector 3 and struggles of local
+                                resistance.
+                            </p>
+                            <video controls>
+                                <source src="video/video1.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interview 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <span class="badge bg-secondary">Civilian Survivor</span>
+                            <h5 class="mt-2">Fatima Begum</h5>
+                            <p><b>Age during war:</b> 19<br><b>Role:</b> Refugee</p>
+                            <p><b>Testimony:</b> Shares experiences of fleeing her village and living in refugee camps.
+                            </p>
+                            <video controls>
+                                <source src="video/video2.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interview 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <span class="badge bg-success">Political Leader</span>
+                            <h5 class="mt-2">Shahidul Islam</h5>
+                            <p><b>Age during war:</b> 32<br><b>Role:</b> Member of Provisional Govt</p>
+                            <p><b>Testimony:</b> Discusses political strategies and coordination with international
+                                allies.
+                            </p>
+                            <video controls>
+                                <source src="video/video3.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interview 4 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <span class="badge bg-primary">Freedom Fighter</span>
+                            <h5 class="mt-2">Karim Hossain</h5>
+                            <p><b>Age during war:</b> 21<br><b>Role:</b> Guerrilla Fighter</p>
+                            <p><b>Testimony:</b> Describes sabotage missions and secret operations against the enemy.
+                            </p>
+                            <video controls>
+                                <source src="video/video3.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interview 5 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <span class="badge bg-secondary">Civilian Survivor</span>
+                            <h5 class="mt-2">Rahima Khatun</h5>
+                            <p><b>Age during war:</b> 18<br><b>Role:</b> Refugee & Volunteer</p>
+                            <p><b>Testimony:</b> Talks about helping wounded fighters and life in relief camps.</p>
+                            <video controls>
+                                <source src="video/video2.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <hr class="bg-light">
+    <div class="text-center pb-3">
+        <p class="mb-0">
+            &copy; <span id="year"></span> Liberation War | <span id="clock"></span>
+        </p>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+
+            const year = now.getFullYear();
+            const time = now.toLocaleTimeString();
+            const date = now.toLocaleDateString();
+
+            document.getElementById("year").textContent = year;
+            document.getElementById("clock").textContent = date + " " + time;
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+</body>
+
+</html>
